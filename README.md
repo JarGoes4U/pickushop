@@ -21,6 +21,11 @@ Optimize and digitize the process of collecting, shipping, and delivering mercha
 2. Pickers: Users responsible for picking merchandise to fulfill orders.
 3. Drivers: Users responsible for transporting and delivering orders to the customer’s home.
 
+## Business Requirements
+BR-01. System must allow users to be linked to their corresponding branch.
+BR-02. System must include a camera-based scanning mechanism to capture the UPC and mark an item as collected.
+BR-03. System must be connected to the branch’s local inventory to manage the suggestion of product substitutes.
+BR-04. System must retrieve only the orders assigned to the specific branch; it must not allow access to orders belonging to other branches.
 
 
 
