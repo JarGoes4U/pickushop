@@ -22,9 +22,16 @@ Optimize and digitize the process of collecting, shipping, and delivering mercha
 3. Drivers: Users responsible for transporting and delivering orders to the customer’s home.
 
 ## Business Requirements
-1. BR-01. System must ensure that each user works exclusively with the orders and inventory of the branch to which they are assigned, thereby ensuring operational segregation between branches.
-2. BR-02. System must enable the reliable and traceable recording of the picking of each item during the picking process, thereby reducing picking errors compared to the current manual method.
-3. BR-03. System should automatically suggest substitute products with similar characteristics when an ordered item is out of stock at the store, thereby preventing cancellations or incomplete deliveries.
+1. BR-01. The system must ensure that each user works exclusively with the orders and inventory of the branch to which they are assigned.
+2. BR-02. The system must allow for the reliable and traceable recording of the retrieval of each item during the picking process.
+3. BR-03. The system must automatically suggest substitute products with similar characteristics when an item is out of stock at the branch.
+4. BR-04. The system must track the status of each order throughout its lifecycle.
+5. BR-05. The system must allow orders to be assigned and reassigned among pickers and drivers within the same branch.
+6. BR-06. The system must track operational actions.
+7. BR-07. The system must allow incidents to be logged during picking and delivery.
+8. BR-08. The system must allow for verifiable confirmation of delivery to the customer.
+
+![Use Cases diagram](docs/images/use-cases.png)
 
 
 
